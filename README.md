@@ -1,0 +1,19 @@
+# Site portfólio do Home In Work
+
+Página de apresentação do aplicativo Home In Work: telas do app, passo a passo do pedido,
+pagamento protegido, parte do profissional, segurança, bastidores técnicos e o vídeo.
+
+É um site estático (HTML e CSS, sem build): abra o `index.html` no navegador ou
+publique a pasta inteira em qualquer hospedagem de site estático.
+
+- `index.html`: a página inteira (estilo e um script pequeno para o carrossel de passos)
+- `img/`: telas do app (com dados de exemplo), ícone e capa do vídeo
+- `video.mp4`: o vídeo de apresentação de 54 segundos
+
+Para ver no computador com um servidor local:
+
+```powershell
+python -m http.server 8090
+```
+
+e abra http://127.0.0.1:8090
