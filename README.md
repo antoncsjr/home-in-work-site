@@ -8,7 +8,7 @@ publique a pasta inteira em qualquer hospedagem de site estático.
 
 - `index.html`: a página inteira (estilo e um script pequeno para o carrossel de passos)
 - `img/`: telas do app (com dados de exemplo), ícone e capa do vídeo
-- `video.mp4`: o vídeo de apresentação de 54 segundos
+- `video.mp4`: o vídeo de apresentação de 58 segundos
 
 Para ver no computador com um servidor local:
 
