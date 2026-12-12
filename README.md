@@ -6,7 +6,8 @@ pagamento protegido, parte do profissional, segurança, bastidores técnicos e o
 É um site estático (HTML e CSS, sem build): abra o `index.html` no navegador ou
 publique a pasta inteira em qualquer hospedagem de site estático.
 
-- `index.html`: a página inteira (estilo e um script pequeno para o carrossel de passos)
+- `index.html`: a página inteira (estilo e um script pequeno: carrossel de passos, faixa de categorias,
+  calculadora de quanto o profissional recebe e animações ao rolar, que respeitam "reduzir movimento")
 - `img/`: telas do app (com dados de exemplo), ícone e capa do vídeo
 - `video.mp4`: o vídeo de apresentação de 58 segundos
 
