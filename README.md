@@ -10,7 +10,7 @@ publique a pasta inteira em qualquer hospedagem de site estático.
 - `index.html`: a página inteira (estilo e um script pequeno: carrossel de passos, faixa de categorias,
   calculadora de quanto o profissional recebe e animações ao rolar, que respeitam "reduzir movimento")
 - `img/`: telas ilustrativas do app (com dados de exemplo), ícone e capa do vídeo
-- `video.mp4`: o vídeo de apresentação de 58 segundos
+- `video.mp4`: o vídeo que explica como o app funciona (85 segundos)
 
 Para ver no computador com um servidor local:
 
